@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quiteña +593 | Pedido</title>
+  <link rel="stylesheet" href="quiteñitacolor.css">
+  <script src="carrito.js" defer></script>
+</head>
+<body>
+  <header>
+    <h1>QUITEÑA +593</h1>
+    <nav aria-label="Navegación principal">
+      <a href="quiteñita.html">Inicio</a>
+      <a href="catalogo.html">Catálogo</a>
+      <a href="pedido.html" aria-current="page">Pedido</a>
+      <a href="envios.html">Envíos</a>
+      <a class="enlace-carrito" href="pedido.html">🛒 Carrito (<span data-contador-carrito>0</span>)</a>
+    </nav>
+  </header>
+
+  <main>
+    <section>
+      <h2>Tu carrito y pedido</h2>
+      <div class="resumen-carrito" aria-live="polite">
+        <p id="carrito-vacio">El carrito está vacío. Agrega productos desde el catálogo.</p>
+        <ul id="lista-carrito"></ul>
+        <p id="total-carrito" class="total-carrito">Total: $0</p>
+      </div>
+      <p id="aviso-formulario">Completa tus datos; al enviar se abrirá WhatsApp con el pedido listo para confirmar.</p>
+      <p class="nota-compra">No se realiza ningún cobro en esta página. Al continuar, se abrirá WhatsApp con los datos que escribiste para que revises el mensaje y decidas si deseas enviarlo. Confirma disponibilidad, envío y total antes de pagar.</p>
+      <form id="formulario-pedido" class="formulario-pedido" aria-describedby="aviso-formulario">
+        <label for="nombre">Nombre completo</label>
+        <input id="nombre" name="nombre" type="text" autocomplete="name" required>
+
+        <label for="whatsapp">WhatsApp</label>
+        <input id="whatsapp" name="whatsapp" type="tel" autocomplete="tel" required>
+
+        <label for="direccion">Dirección</label>
+        <textarea id="direccion" name="direccion" autocomplete="street-address" required></textarea>
+
+        <button type="submit" disabled>Enviar pedido por WhatsApp</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <nav class="redes-sociales" aria-label="Redes sociales">
+      <a href="https://www.instagram.com/vlg2006/" target="_blank" rel="noopener noreferrer">Instagram @vlg2006</a>
+      <a href="https://www.tiktok.com/@vlgx2006" target="_blank" rel="noopener noreferrer">TikTok @vlgx2006</a>
+      <a href="https://www.tiktok.com/@vlg2006" target="_blank" rel="noopener noreferrer">TikTok @vlg2006</a>
+    </nav>
+    <p>QUITEÑA +593 © 2026</p>
+  </footer>
+</body>
+</html>
